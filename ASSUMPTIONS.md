@@ -136,6 +136,13 @@ both of which contain rain. Neither fits "clear sky", so no honest mapping exist
 illustration regardless, and that is followed: the artwork is decorative and the actual condition
 is stated in words beneath it.
 
+**The weather illustration sits further right than the mockup places it.** Figma keeps it inside
+the card. Held there, it overlaps the "Today's Weather" heading by 29px at 320px, because the
+illustration is a fixed 157px while the card narrows with the viewport — the mobile frame is drawn
+at 393px, where the collision does not appear. Shifting it 32px right clears the heading at every
+width down to 320px. The cost is that it bleeds 11px past the card's edge, which reads as
+deliberate against a glass panel, and it still stops 7px short of the viewport at 320px.
+
 **Touch target.** The theme toggle is 44px tall to meet the minimum recommended tap size, rather
 than matching the visual weight of surrounding text.
 

@@ -15,7 +15,7 @@ function WeatherCard({ weather }: WeatherCardProps) {
       <img
         src={weatherIcon}
         alt=""
-        className="pointer-events-none absolute -top-17 right-0 w-39.25 sm:-top-23.75 sm:w-75"
+        className="pointer-events-none absolute -top-17 -right-8 w-39.25 sm:-top-23.75 sm:right-0 sm:w-75"
       />
 
       <h1 className="text-sm sm:text-base">Today&apos;s Weather</h1>
