@@ -1,0 +1,80 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --animate-reveal: reveal 220ms ease-out;
+
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+  }
+
+  --font-sans: 'Noto Sans', system-ui, -apple-system, sans-serif;
+}
+
+/* Semantic tokens, so components never branch on the theme themselves.
+   Values are read straight off the Figma frames "Desktop - Light" / "Desktop - Dark". */
+@theme inline {
+  --color-surface: var(--c-surface);
+  --color-surface-row: var(--c-surface-row);
+  --color-row-ring: var(--c-row-ring);
+  --color-field: var(--c-field);
+  --color-accent: var(--c-accent);
+  --color-card-ring: var(--c-card-ring);
+  --color-divider: var(--c-divider);
+  --color-body: var(--c-body);
+  --color-subtle: var(--c-subtle);
+  --color-faint: var(--c-faint);
+  --color-label: var(--c-label);
+  --color-temp: var(--c-temp);
+  --color-pill: var(--c-pill);
+  --color-pill-ring: var(--c-pill-ring);
+  --color-pill-fg: var(--c-pill-fg);
+  --color-alert: var(--c-alert);
+  --color-alert-fg: var(--c-alert-fg);
+}
+
+:root {
+  --app-bg: url('./assets/bg-light.png');
+  --c-surface: #ffffff33;
+  --c-surface-row: #ffffff66;
+  --c-row-ring: rgb(255 255 255 / 0.85);
+  --c-field: #ffffff33;
+  --c-accent: #6c40b5;
+  --c-card-ring: #ffffff80;
+  --c-divider: rgb(0 0 0 / 0.1);
+  --c-body: #000000;
+  --c-subtle: #666666;
+  --c-faint: #000000;
+  --c-label: rgb(0 0 0 / 0.7);
+  --c-temp: #6c40b5;
+  --c-pill: #ffffff;
+  --c-pill-ring: transparent;
+  --c-pill-fg: rgb(0 0 0 / 0.5);
+  --c-alert: rgb(190 24 24 / 0.12);
+  --c-alert-fg: #a11212;
+}
+
+.dark {
+  --app-bg: url('./assets/bg-dark.png');
+  --c-surface: #1a1a1a4d;
+  --c-surface-row: #1a1a1a80;
+  --c-row-ring: rgb(255 255 255 / 0.35);
+  --c-field: #1a1a1a80;
+  --c-accent: #28124d;
+  --c-card-ring: transparent;
+  --c-divider: rgb(255 255 255 / 0.15);
+  --c-body: #ffffff;
+  --c-subtle: #ffffff;
+  --c-faint: rgb(255 255 255 / 0.5);
+  --c-label: rgb(255 255 255 / 0.75);
+  --c-temp: #ffffff;
+  --c-pill: transparent;
+  --c-pill-ring: rgb(255 255 255 / 0.4);
+  --c-pill-fg: #ffffff;
+  --c-alert: rgb(248 113 113 / 0.16);
+  --c-alert-fg: #fca5a5;
+}
