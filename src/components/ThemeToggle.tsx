@@ -1,7 +1,7 @@
 import { cn } from '@/lib/cn'
 import type { Theme } from '@/hooks/useTheme'
-import MoonIcon from './icons/MoonIcon'
-import SunIcon from './icons/SunIcon'
+import MoonIcon from '@/components/icons/MoonIcon'
+import SunIcon from '@/components/icons/SunIcon'
 
 type ThemeToggleProps = {
   theme: Theme

@@ -1,9 +1,9 @@
 import type { FormEvent } from 'react'
 import { cn } from '@/lib/cn'
 import SearchField from './SearchField'
-import CloseIcon from './icons/CloseIcon'
-import SearchIcon from './icons/SearchIcon'
-import SpinnerIcon from './icons/SpinnerIcon'
+import CloseIcon from '@/components/icons/CloseIcon'
+import SearchIcon from '@/components/icons/SearchIcon'
+import SpinnerIcon from '@/components/icons/SpinnerIcon'
 
 type SearchFormProps = {
   city: string
