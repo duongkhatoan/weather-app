@@ -130,6 +130,19 @@ light glass card — measured, even a fully opaque white fill moved the rendered
 255, whereas a hairline echoes the border the main card already uses. The row deliberately keeps
 `cursor: auto`: only its two buttons do anything, and a pointer cursor would promise otherwise.
 
+**No skeleton while a search runs.** A skeleton replaces content with a placeholder, and here
+there is usually content worth keeping: checked against an artificially delayed request, the
+previous reading stays legible for the whole wait. Trading a usable answer for a grey outline of
+one is a loss at any connection speed, and the slower the connection the longer that loss lasts.
+The spinner in the search button reports the work instead, without moving the layout, and
+`aria-busy` on the form says the same to assistive technology. The history's own search buttons
+disable at the same moment, because on a phone the spinner sits above the fold and the row being
+clicked may not.
+
+On the connection this was built on the request returned in 110ms to 180ms across ten calls, fast
+enough that a skeleton would have flashed rather than informed — but that is one machine on one
+network, not something the app can assume.
+
 **The weather illustration does not change with the weather.** The API distinguishes nine
 conditions across day and night — eighteen icon codes — while the design ships two illustrations,
 both of which contain rain. Neither fits "clear sky", so no honest mapping exists. Figma uses one
