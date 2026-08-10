@@ -1,5 +1,5 @@
-import { capitalise, formatCityTime } from '../lib/format'
-import type { Weather } from '../types/weather'
+import { capitalise, formatCityTime } from '@/lib/format'
+import type { Weather } from '@/types/weather'
 
 const ENDPOINT = 'https://api.openweathermap.org/data/2.5/weather'
 const API_KEY = import.meta.env.VITE_OPENWEATHER_API_KEY

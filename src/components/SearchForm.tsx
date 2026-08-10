@@ -1,5 +1,5 @@
 import type { FormEvent } from 'react'
-import { cn } from '../lib/cn'
+import { cn } from '@/lib/cn'
 import SearchField from './SearchField'
 import CloseIcon from './icons/CloseIcon'
 import SearchIcon from './icons/SearchIcon'
@@ -38,7 +38,7 @@ function SearchForm({
       aria-busy={isSearching}
       className="flex items-stretch gap-2.5 sm:gap-5"
     >
-      <div className="flex h-10 min-w-0 flex-1 rounded-lg bg-field sm:h-[60px] sm:rounded-[20px]">
+      <div className="flex h-10 min-w-0 flex-1 rounded-lg bg-field sm:h-15 sm:rounded-[20px]">
         <SearchField
           id="city"
           label="City"
@@ -65,9 +65,9 @@ function SearchForm({
         className={cn(BUTTON_CLASS, 'bg-accent text-white')}
       >
         {isSearching ? (
-          <SpinnerIcon className="size-[23px] sm:size-[34px]" />
+          <SpinnerIcon className="size-5.75 sm:size-8.5" />
         ) : (
-          <SearchIcon className="size-[23px] sm:size-[34px]" />
+          <SearchIcon className="size-5.75 sm:size-8.5" />
         )}
       </button>
 

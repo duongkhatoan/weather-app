@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
-import { fetchWeather, WeatherError, type WeatherErrorKind } from '../api/weather'
-import type { Weather } from '../types/weather'
+import { fetchWeather, WeatherError, type WeatherErrorKind } from '@/api/weather'
+import type { Weather } from '@/types/weather'
 
 export type SearchFailure = {
   kind: WeatherErrorKind

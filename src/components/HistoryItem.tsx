@@ -1,5 +1,5 @@
-import { formatSearchTime } from '../lib/format'
-import type { SearchRecord } from '../types/weather'
+import { formatSearchTime } from '@/lib/format'
+import type { SearchRecord } from '@/types/weather'
 import SearchIcon from './icons/SearchIcon'
 import TrashIcon from './icons/TrashIcon'
 

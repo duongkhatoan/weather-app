@@ -1,4 +1,4 @@
-import type { SearchFailure } from '../hooks/useWeatherSearch'
+import type { SearchFailure } from '@/hooks/useWeatherSearch'
 
 type ErrorBannerProps = {
   failure: SearchFailure
