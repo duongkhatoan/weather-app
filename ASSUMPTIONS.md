@@ -26,7 +26,7 @@ number. The app requests `units=metric` and shows real Celsius.
 city **and** country. The requirement wins: two fields share one glass bar, styled after Figma.
 
 **Clear button.** Present in the wireframe, absent from Figma. Added as a glass icon button beside
-Search, so it reads as a peer of the primary action rather than a field-level control.
+Search: the wireframe pairs the two, and the pairing reads as "run this search" / "start over".
 
 **Numbered history rows.** The wireframe numbers each row (`1.`, `2.`, …); Figma does not. The Figma
 appearance is used, but the list is an `<ol>` — the order is real (newest first) and assistive
@@ -90,8 +90,8 @@ history row uses the visitor's own clock, because it describes when they ran the
 **Repeated searches do not duplicate.** Searching a place already in the history moves that row to
 the top and updates its time.
 
-**Clear resets the search, not the history.** It empties both fields, the result and any error.
-History rows have their own delete buttons.
+**Clear only resets the inputs.** It empties both fields but leaves the current result or error, URL,
+and history in place. History rows have their own delete buttons.
 
 **The search lives in the URL.** A successful or failed search writes `?city=…&country=…`, and
 opening such a link fills the fields and runs the search, so a result can be shared. `replaceState`

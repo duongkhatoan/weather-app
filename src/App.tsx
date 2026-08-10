@@ -15,7 +15,7 @@ const openedWith = readSearchParams()
 
 function App() {
   const { theme, toggleTheme } = useTheme()
-  const { weather, failure, isSearching, search, reset } = useWeatherSearch()
+  const { weather, failure, isSearching, search } = useWeatherSearch()
   const { records, addRecord, removeRecord } = useSearchHistory()
 
   const [city, setCity] = useState(openedWith.city)
@@ -51,11 +51,9 @@ function App() {
     return runSearch(record.city, record.country)
   }
 
-  const clearSearch = () => {
+  const clearInputs = () => {
     setCity('')
     setCountry('')
-    reset()
-    writeSearchParams({ city: '', country: '' })
   }
 
   return (
@@ -70,7 +68,7 @@ function App() {
           onCityChange={setCity}
           onCountryChange={setCountry}
           onSubmit={() => runSearch(city, country)}
-          onClear={clearSearch}
+          onClear={clearInputs}
           isSearching={isSearching}
         />
 

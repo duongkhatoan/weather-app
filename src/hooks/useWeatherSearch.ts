@@ -12,7 +12,7 @@ function useWeatherSearch() {
   const [failure, setFailure] = useState<SearchFailure | null>(null)
   const [isSearching, setIsSearching] = useState(false)
 
-  // Clearing mid-request must not let the reply land afterwards and undo the clear.
+  // A newer search must not let an older reply land afterwards and overwrite it.
   const currentRequest = useRef(0)
 
   /** Resolves to the weather on success, or null if it failed or was superseded. */
@@ -37,14 +37,7 @@ function useWeatherSearch() {
     }
   }
 
-  const reset = () => {
-    currentRequest.current += 1
-    setWeather(null)
-    setFailure(null)
-    setIsSearching(false)
-  }
-
-  return { weather, failure, isSearching, search, reset }
+  return { weather, failure, isSearching, search }
 }
 
 export default useWeatherSearch
