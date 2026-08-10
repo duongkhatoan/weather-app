@@ -1,7 +1,7 @@
 # Today's Weather
 
 A single-page weather lookup built for the Software Engineer (Frontend) test. Search a city, see
-its current conditions, and keep a history of previous searches that can be replayed or cleared.
+its current conditions, and keep a history of previous searches that can be replayed or removed.
 
 Built from the Figma design supplied with the brief, in both its light and dark themes.
 
@@ -38,7 +38,8 @@ npm run preview    # serve the production build
 - Search history persists across reloads. Each row can re-run its search or be deleted, and
   searching a place again moves it to the top rather than duplicating it.
 - A failed search explains what to do next instead of only reporting failure.
-- Light and dark themes, switchable and remembered, defaulting to the system preference.
+- Light and dark themes: follows the system preference, including when it changes, until you
+  pick a side — then it remembers that.
 - The search is reflected in the URL (`?city=…&country=…`), so a result can be shared as a link and
   opening one runs the search automatically.
 

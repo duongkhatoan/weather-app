@@ -119,8 +119,8 @@ including the 880 KB background images, and their ~4 KB ceiling is tight for a g
 against the rendered glass bar that is **1.94:1**, where WCAG AA requires 4.5:1 for small text.
 Raised to 70% in light and 75% in dark, giving **4.57:1** and **4.55:1**.
 
-**Focus states.** The mockups define none. Fields take a 2px accent outline on focus; without it a
-keyboard user cannot tell which field is active, which fails WCAG 2.4.7.
+**Focus states.** The mockups define none. Fields and the theme toggle take a 2px outline on
+focus; without it a keyboard user cannot tell what is active, which fails WCAG 2.4.7.
 
 **Interaction states the mockups do not cover.** Figma defines no hover, focus, loading or empty
 state, so these were designed to fit rather than invented freely: buttons fade on hover, the search
@@ -136,7 +136,7 @@ both of which contain rain. Neither fits "clear sky", so no honest mapping exist
 illustration regardless, and that is followed: the artwork is decorative and the actual condition
 is stated in words beneath it.
 
-**The weather illustration sits further right than the mockup places it.** Figma keeps it inside
+**Its position differs from the mockup on small screens.** Figma keeps the illustration inside
 the card. Held there, it overlaps the "Today's Weather" heading by 29px at 320px, because the
 illustration is a fixed 157px while the card narrows with the viewport — the mobile frame is drawn
 at 393px, where the collision does not appear. Shifting it 32px right clears the heading at every
