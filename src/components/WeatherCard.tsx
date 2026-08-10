@@ -32,8 +32,10 @@ function WeatherCard({ weather }: WeatherCardProps) {
       </p>
 
       {/* Two columns on mobile; `sm:contents` flattens them into one row for desktop. */}
-      <div className="mt-1.5 flex items-end justify-between gap-4 text-sm leading-tight text-subtle sm:mt-2.5 sm:items-center sm:justify-start sm:gap-x-8 sm:text-base">
-        <span className="min-w-0 truncate font-bold">{weather.label}</span>
+      <div className="mt-1.5 flex items-end justify-between gap-4 text-sm leading-tight text-subtle sm:mt-2.5 sm:items-center sm:justify-start sm:gap-x-6 sm:text-base">
+        <span className="min-w-0 truncate font-bold" title={weather.label}>
+          {weather.label}
+        </span>
 
         {/* Negative margin lets the column rise alongside the temperature, as in the mockup. */}
         <div className="-mt-6.5 flex flex-col items-end gap-1.5 text-right sm:contents">
