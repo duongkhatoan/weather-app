@@ -1,4 +1,4 @@
-import type { SearchRecord } from '../types/weather'
+import type { SearchRecord } from '@/types/weather'
 import HistoryItem from './HistoryItem'
 
 type SearchHistoryProps = {
@@ -10,15 +10,15 @@ type SearchHistoryProps = {
 
 function SearchHistory({ records, onSearch, onDelete, isSearching }: SearchHistoryProps) {
   return (
-    <section className="rounded-3xl bg-surface p-[17px] sm:p-5">
-      <h2 className="px-[3px] text-sm sm:px-1.5 sm:text-base">Search History</h2>
+    <section className="rounded-3xl bg-surface p-4.25 sm:p-5">
+      <h2 className="px-0.75 text-sm sm:px-1.5 sm:text-base">Search History</h2>
 
       {records.length === 0 ? (
         <p className="py-10 text-center text-sm text-label sm:py-14 sm:text-base">
           No searches yet. Search a city to begin.
         </p>
       ) : (
-        <ol className="mt-[26px] flex flex-col gap-[18px]">
+        <ol className="mt-6.5 flex flex-col gap-4.5">
           {records.map((record) => (
             <HistoryItem
               key={record.id}

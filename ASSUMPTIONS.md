@@ -32,11 +32,17 @@ Search, so it reads as a peer of the primary action rather than a field-level co
 appearance is used, but the list is an `<ol>` — the order is real (newest first) and assistive
 technology still announces position, without adding markers the design does not have.
 
-**Description row.** The wireframe lists both `Clouds` (the short condition) and
-`Description: scattered clouds`. The Figma meta row has room for only one, and the long form
-overflows on long city names — measured at 656px against 620px of available width for
-"Ho Chi Minh City, VN". The short form stays in the meta row; the long form takes the
-`H: … L: …` line, which is almost always free (see below).
+**Description row, and the slot it freed.** The wireframe lists both `Clouds` (the short
+condition, `weather[0].main`) and `Description: scattered clouds` (`weather[0].description`).
+Showing both turned out to repeat one fact twice: across every location checked, the short form
+was contained in the long one — `Rain` inside `Light rain`, `Clouds` inside `Overcast clouds`,
+`Clear` inside `Clear sky`. It is the same field at two levels of detail, not two facts.
+
+So the long form is the one kept, and it takes the `H: … L: …` line, which is otherwise always
+empty (see below). Its old place in the meta row now shows **Feels like**, which the reading does
+not otherwise carry and which diverges from the measured temperature by as much as 7°C — 33° and
+40° in Singapore on the day this was written. Deviating from the mockup here buys a fact the page
+did not have, in a slot that was repeating one it already showed.
 
 ## 2. What the API actually returns
 

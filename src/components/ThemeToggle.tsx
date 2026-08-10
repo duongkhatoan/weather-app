@@ -1,7 +1,7 @@
-import { cn } from '../lib/cn'
-import type { Theme } from '../hooks/useTheme'
-import MoonIcon from './icons/MoonIcon'
-import SunIcon from './icons/SunIcon'
+import { cn } from '@/lib/cn'
+import type { Theme } from '@/hooks/useTheme'
+import MoonIcon from '@/components/icons/MoonIcon'
+import SunIcon from '@/components/icons/SunIcon'
 
 type ThemeToggleProps = {
   theme: Theme
@@ -24,7 +24,7 @@ function ThemeToggle({ theme, onToggle, className }: ThemeToggleProps) {
         className,
       )}
     >
-      {theme === 'dark' ? <SunIcon className="size-4 sm:size-[18px]" /> : <MoonIcon className="size-4 sm:size-[18px]" />}
+      {theme === 'dark' ? <SunIcon className="size-4 sm:size-4.5" /> : <MoonIcon className="size-4 sm:size-4.5" />}
       <span className="hidden sm:inline">{nextSky}</span>
     </button>
   )

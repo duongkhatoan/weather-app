@@ -38,7 +38,7 @@
 }
 
 :root {
-  --app-bg: url('./assets/bg-light.png');
+  --app-bg: url('@/assets/bg-light.png');
   --c-surface: #ffffff33;
   --c-surface-row: #ffffff66;
   --c-row-ring: rgb(255 255 255 / 0.85);
@@ -59,7 +59,7 @@
 }
 
 .dark {
-  --app-bg: url('./assets/bg-dark.png');
+  --app-bg: url('@/assets/bg-dark.png');
   --c-surface: #1a1a1a4d;
   --c-surface-row: #1a1a1a80;
   --c-row-ring: rgb(255 255 255 / 0.35);

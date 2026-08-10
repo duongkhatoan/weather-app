@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
-import { readJson, writeJson } from '../lib/storage'
-import type { SearchRecord, Weather } from '../types/weather'
+import { readJson, writeJson } from '@/lib/storage'
+import type { SearchRecord, Weather } from '@/types/weather'
 
 const STORAGE_KEY = 'weather-app:history'
 

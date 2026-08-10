@@ -1,4 +1,4 @@
-import { cn } from '../lib/cn'
+import { cn } from '@/lib/cn'
 
 type SearchFieldProps = {
   id: string
@@ -14,7 +14,7 @@ function SearchField({ id, label, value, onChange, required, className }: Search
   return (
     <div
       className={cn(
-        'flex min-w-0 flex-col justify-center px-[11px] sm:px-[22px]',
+        'flex min-w-0 flex-col justify-center px-2.75 sm:px-5.5',
         // The input itself has no border, so the focus ring goes on the whole field.
         'focus-within:outline-2 focus-within:-outline-offset-2 focus-within:outline-accent',
         className,
