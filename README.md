@@ -33,8 +33,8 @@ npm run preview    # serve the production build
 ## What it does
 
 - Search by city, with an optional country code. OpenWeather resolves a bare city name on its own.
-- Results show the temperature, condition, description, humidity, and the observation time **in the
-  searched city's timezone**.
+- Results show the temperature, what it feels like, the conditions, humidity, and the observation
+  time **in the searched city's timezone**.
 - Search history persists across reloads. Each row can re-run its search or be deleted, and
   searching a place again moves it to the top rather than duplicating it.
 - A failed search explains what to do next instead of only reporting failure.
